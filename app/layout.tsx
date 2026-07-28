@@ -1,0 +1,70 @@
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+
+const SITE_URL = "https://towhold.in";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: "TowHold | Emergency Bike Roadside Assistance Chennai",
+  description:
+    "Emergency roadside bike assistance across Chennai. Share your location and get connected to roadside help instantly.",
+  keywords: [
+    "bike breakdown help Chennai",
+    "roadside assistance Chennai",
+    "two wheeler towing Chennai",
+    "bike SOS Chennai",
+    "emergency bike repair Chennai",
+  ],
+  openGraph: {
+    title: "TowHold | Emergency Bike Roadside Assistance Chennai",
+    description:
+      "Emergency roadside bike assistance across Chennai. Share your location and get connected to roadside help instantly.",
+    url: SITE_URL,
+    siteName: "TowHold",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "TowHold | Emergency Bike Roadside Assistance Chennai",
+    description:
+      "Emergency roadside bike assistance across Chennai. Share your location and get connected to roadside help instantly.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0B0B0D",
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        />
+      </head>
+      <body className="font-sans bg-bg text-white antialiased min-h-screen">
+        {children}
+      </body>
+    </html>
+  );
+}
