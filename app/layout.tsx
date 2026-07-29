@@ -5,9 +5,12 @@ const SITE_URL = "https://towhold.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "TowHold | Emergency Bike Roadside Assistance Chennai",
-  description:
-    "Emergency roadside bike assistance across Chennai. Share your location and get connected to roadside help instantly.",
+ title: {
+  default: "TowHold - Emergency Bike Roadside Assistance in Chennai",
+  template: "%s | TowHold",
+},
+ description:
+  "TowHold is Chennai's emergency bike roadside assistance platform. Get help for breakdowns, flat tyres, fuel delivery and bike transport by sharing your live location.",
   keywords: [
     "bike breakdown help Chennai",
     "roadside assistance Chennai",
@@ -15,15 +18,31 @@ export const metadata: Metadata = {
     "bike SOS Chennai",
     "emergency bike repair Chennai",
   ],
+  icons: {
+  icon: "/favicon.ico",
+  shortcut: "/favicon.ico",
+  apple: "/apple-touch-icon.png",
+},
+  alternates: {
+  canonical: "https://towhold.in",
+},
   openGraph: {
-    title: "TowHold | Emergency Bike Roadside Assistance Chennai",
-    description:
-      "Emergency roadside bike assistance across Chennai. Share your location and get connected to roadside help instantly.",
-    url: SITE_URL,
-    siteName: "TowHold",
-    locale: "en_IN",
-    type: "website",
-  },
+  title: "TowHold",
+  description:
+    "Emergency Bike Roadside Assistance in Chennai.",
+  url: SITE_URL,
+  siteName: "TowHold",
+  locale: "en_IN",
+  type: "website",
+  images: [
+    {
+      url: "/og-image.png",
+      width: 1200,
+      height: 630,
+      alt: "TowHold",
+    },
+  ],
+},
   twitter: {
     card: "summary_large_image",
     title: "TowHold | Emergency Bike Roadside Assistance Chennai",
